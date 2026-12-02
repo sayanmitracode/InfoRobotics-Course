@@ -42,8 +42,8 @@ theme:
   font:
     text: Source Sans 3
     code: JetBrains Mono
-  icon:
-    logo: material/radio-tower
+  logo: assets/images/logo-light.png
+  favicon: assets/images/favicon.png
 
 extra_css:
   - stylesheets/extra.css

@@ -5,12 +5,13 @@
   --ibr-orange: #CC7A33;
   --ibr-blue-tint: #E4EDF7;
   --ibr-orange-tint: #F6E9DC;
+  --ibr-navy: #242974;
 }
 
 [data-md-color-primary="custom"] {
-  --md-primary-fg-color: var(--ibr-blue-dark);
+  --md-primary-fg-color: var(--ibr-navy);
   --md-primary-fg-color--light: var(--ibr-blue);
-  --md-primary-fg-color--dark: #264A6E;
+  --md-primary-fg-color--dark: #1A1E57;
   --md-primary-bg-color: #FFFFFF;
 }
 [data-md-color-accent="custom"] {
@@ -23,6 +24,10 @@
   --ibr-blue-tint: #22303F;
   --ibr-orange-tint: #3A2C20;
 }
+
+/* Header and tabs: the logo's navy */
+.md-header, .md-tabs { background-color: var(--ibr-navy); }
+.md-header__button.md-logo img { height: 2.1rem; }
 
 /* Home page header */
 .ibr-hero { padding: 0.4rem 0 0.8rem; border-bottom: 3px solid var(--ibr-orange); margin-bottom: 1.2rem; }
