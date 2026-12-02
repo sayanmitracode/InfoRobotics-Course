@@ -10,10 +10,10 @@ Part I develops worst-case, set-valued techniques: quotients by indistinguishabi
 
 Students will be able to:
 
-- compute the minimal state a task requires, exactly (as a quotient or Hankel rank) or approximately (from singular values);
-- prove lower bounds on memory, sensing and communication with quotient, Hankel, covering-and-entropy, and rate-distortion or directed-information arguments;
-- construct matching algorithms: minimal machines, realizations from data, coder-controllers, optimal encoders (Blahut-Arimoto) and sensor designs (semidefinite programming);
-- evaluate an implemented policy against these bounds under explicit memory, sensing and communication budgets, in simulation and on logged data.
+- mathematically model information processing systems, including robots, in terms of information flow pipelines and analyze their bottlenecks;
+- compute the minimal state or memory or sensing a task requires;
+- evaluate an implemented policy against these bounds under explicit memory, sensing and communication budgets, in simulation and on logged data;
+- formulate, execute, and communicate research.
 
 ## Prerequisites
 
@@ -41,8 +41,8 @@ S. Mitra, *Information Bottlenecks in Robotics*, lecture notes, 2027. Chapters a
 ## Grading
 
 - **Participation, 10%.** Attendance, and peer review of other teams' project pitches, check-ins and presentations.
-- **Exams and quizzes, 40%.** In-class quizzes of 15 minutes, mostly multiple choice and true/false, on paper; the lowest quiz score is dropped.
-- **Class project, 50%.** Pitch, midpoint check-in, presentation and written report.
+- **Exams and quizzes, 30%.** In-class quizzes of 15 minutes, mostly multiple choice and true/false, on paper; the lowest quiz score is dropped.
+- **Class project, 60%.** Pitch, midpoint check-in, presentation and written report.
 
 ## Policies
 
